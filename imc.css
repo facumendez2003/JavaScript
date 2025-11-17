@@ -1,0 +1,9 @@
+.centrado {
+    text-align: center;
+    border: 1px black solid;
+    display: grid;
+    place-items: center;
+
+
+}
+
